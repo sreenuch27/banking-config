@@ -1,5 +1,5 @@
 accounts:
-  message: "Welcome to Accounts Microservice"
+  message: "Welcome to Accounts Microservice V2"
   contactDetails:
     name: "Accounts Support Team"
     email: "accounts@example.com"
