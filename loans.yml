@@ -1,0 +1,5 @@
+loans:
+  message: "Welcome to Loans Microservice"
+  contactDetails:
+    name: "Loans Support Team"
+    email: "loans@example.com"

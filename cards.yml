@@ -1,0 +1,5 @@
+cards:
+  message: "Welcome to Cards Microservice"
+  contactDetails:
+    name: "Cards Support Team"
+    email: "cards@example.com"
